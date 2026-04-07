@@ -1,0 +1,10 @@
+data_collection/*
+*.npy
+*.ply
+*.zip
+results/*
+hw3/pybullet_robot_envs/*
+hw3/pybullet_planning/*
+hw3/ravens/*
+hw1/Demo_Video/*
+hw1/result/*

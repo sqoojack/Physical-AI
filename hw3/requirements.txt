@@ -1,0 +1,16 @@
+absl-py
+gym
+numpy
+pybullet
+matplotlib
+opencv-python
+meshcat
+scipy
+scikit-image
+tensorflow
+tensorflow-addons
+tensorflow_hub
+transforms3d
+numpy-quaternion
+open3d
+numba
